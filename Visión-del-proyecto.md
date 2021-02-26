@@ -19,7 +19,7 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 •Permitir al usuario registrar su trayectoria en el servicio que brinda.
 •Contactar con clientes interesados.
 
-# Unidad administrativa y solicitante
+# Unidad administrativa solicitante e involucrados
 | **Unidad administrativa solicitante**| **Involucrados en la solicitud** |
 | :-------------|:-----------|
 | Universidad Veracruzana, Facultad Estadística e Informática. | Omar Baltazar Islas: Diseñador de UX/UI, analista y programador.
