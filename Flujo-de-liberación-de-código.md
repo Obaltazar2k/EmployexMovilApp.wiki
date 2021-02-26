@@ -5,7 +5,7 @@ Este proyecto trabaja sobre un flujo de liberación de código que ayuda al desa
 Este flujo de trabajo no agrega ningún concepto o comando nuevo más allá de lo que se requiere para el flujo de trabajo de la rama de funciones. En cambio, asigna roles muy específicos a diferentes ramas y define cómo y cuándo deben interactuar. Además de las ramas de funciones, utiliza ramas individuales para preparar, mantener y registrar versiones.
 
 # Ramas de trabajo
-## Rama `master `y rama `develop`
+## Rama `master` y rama `develop`
 En lugar de una sola rama principal, trabajaremos en un flujo de trabajo que utiliza dos ramas para registrar el historial del proyecto. 
 La rama `master` almacena el historial de versiones oficiales y la rama de `develop` sirve como rama de integración de funciones y desarrollo. También es conveniente etiquetar todas las confirmaciones en la rama `master` con un número de versión.
 La rama de `develop` contendrá el historial completo del proyecto, mientras que `master` contendrá una versión abreviada. 
