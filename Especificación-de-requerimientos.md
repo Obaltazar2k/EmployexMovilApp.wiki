@@ -40,7 +40,7 @@
 | ------------- | ------------- | ------------- |
 | Omar Baltazar Islas | Integrante del equipo| N/A |
 
-## Elaboración
+## Autorización
 | Nombre | Puesto | Firma |
 | ------------- | ------------- | ------------- |
 | Omar Baltazar Islas | Integrante del equipo| N/A |
