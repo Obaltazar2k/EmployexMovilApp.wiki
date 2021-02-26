@@ -50,6 +50,17 @@ podemos dividir en 3 secciones un mensaje: asunto, cuerpo y pie, siendo el `asun
 
 | Sección | Descripción |
 | ------------- | ------------- |
-| **Asunto** | Breve resumen de los cambios realizados |
-| **Cuerpo** | Explicación opcional más detallada que aporta contexto e información adicional |
-| **Pie** | Datos opcionales como IDs de issue trackers |
+| `Asunto` | Breve resumen de los cambios realizados |
+| `Cuerpo`| Explicación opcional más detallada que aporta contexto e información adicional |
+| `Pie`| Datos opcionales como IDs de issue trackers |
+
+### El `asunto`
+Debe comenzar con letra mayúscula y terminar sin punto. No debería contener más de 50 caracteres. Esto garantiza legibilidad de cara a las herramientas que muestran los mensajes, y provoca al autor la necesidad de sintetizar de forma concisa. Por último, debe estar escrito en tiempo verbal imperativo. Por ejemplo:
+* Agrega nueva dirección de campo en la entidad de usuario
+* Corrige error donde el usuario no puede registrarse
+
+### El `cuerpo`
+Si el contenido y contexto del commit se puede explicar en el asunto, no es necesario incluir un cuerpo. Sin embargo, si vemos adecuado incluir más información se agrega en este apartado. Al contrario que el asunto, el contenido (cuerpo) sí termina las frases con un punto, y se pueden utilizar varias frases e incluso crear listas con guiones o asteriscos.
+
+### El `pie`
+En las últimas líneas se pueden poner referencias a los ids de los issues afectados o relacionados.
