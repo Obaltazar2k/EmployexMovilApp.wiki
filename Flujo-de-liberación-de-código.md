@@ -1,0 +1,25 @@
+# Introducción
+A continuación, se describirá el flujo de liberación de código que se llevará a cabo en el tiempo de trabajo de este proyecto.
+Este proyecto trabaja sobre un flujo de liberación de código que ayuda al desarrollo continuo de software, que se define en un modelo de ramificación estricto diseñado en torno a las versiones y lanzamiento del proyecto, proporcionando así un marco sólido para gestionar proyectos más grandes.
+
+Este flujo de trabajo no agrega ningún concepto o comando nuevo más allá de lo que se requiere para el flujo de trabajo de la rama de funciones. En cambio, asigna roles muy específicos a diferentes ramas y define cómo y cuándo deben interactuar. Además de las ramas de funciones, utiliza ramas individuales para preparar, mantener y registrar versiones.
+
+# Ramas de trabajo
+## Rama `master `y rama `develop`
+En lugar de una sola rama principal, trabajaremos en un flujo de trabajo que utiliza dos ramas para registrar el historial del proyecto. 
+La rama `master` almacena el historial de versiones oficiales y la rama de `develop` sirve como rama de integración de funciones y desarrollo. También es conveniente etiquetar todas las confirmaciones en la rama `master` con un número de versión.
+La rama de `develop` contendrá el historial completo del proyecto, mientras que `master` contendrá una versión abreviada. 
+
+## Rama `feature`
+Cada característica y/o función nueva debe residir en su propia rama, que se puede enviar al repositorio central para respaldo / colaboración. Pero, en lugar de ramificarse fuera de `master`, las ramas de `feature` usan `develop` como su rama principal. Cuando una función está completa, se vuelve a fusionar en `develop`. Las ramas de `feature` nunca deben interactuar directamente con `master`.
+Las ramas de `feature` generalmente se crean a partir de la última rama de `develop`.
+
+## Rama `release`
+Una vez que el `develop` ha adquirido suficientes funciones para un lanzamiento (o se acerca una fecha de lanzamiento predeterminada), se debe bifurcar una rama de `release` fuera de `develop`. La creación de esta rama inicia el siguiente ciclo de lanzamiento, por lo que no se pueden agregar nuevas características después de este punto; solo las correcciones de errores, la generación de documentación y otras tareas orientadas al lanzamiento deben ir en esta rama. Una vez que está lista para enviarse, la rama de `release` se fusiona en `master` y se etiqueta con un número de versión. Además, debe fusionarse nuevamente en `develop`, que puede haber progresado desde que se inició el lanzamiento. 
+
+El uso de una rama dedicada para preparar lanzamientos hace posible que un equipo perfeccione el lanzamiento actual mientras otro equipo continúa trabajando en funciones para el próximo lanzamiento. También crea fases de desarrollo bien definidas (por ejemplo, es fácil decir, "Esta semana nos estamos preparando para la versión 4.0" y verlo realmente en la estructura del repositorio).
+
+## Rama `hotfix`
+Las ramas de mantenimiento o `hotfix` se utilizan para parchear rápidamente las versiones de producción. Las ramas de `hotfix` se parecen mucho a las ramas de `release` y las ramas de `feature`, excepto que se basan en master en lugar de `develop`. Esta es la única rama que debe bifurcarse directamente fuera del `master`. Tan pronto como se complete la corrección, se debe fusionar tanto en el `master` como en `develop` (o la rama de la versión actual), y el `master `debe etiquetarse con un número de versión actualizado.
+
+Tener una línea de desarrollo dedicada a la corrección de errores permite a nuestro equipo abordar los problemas sin interrumpir el resto del flujo de trabajo o esperar el próximo ciclo de lanzamiento. 
