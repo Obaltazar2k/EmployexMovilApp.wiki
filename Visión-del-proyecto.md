@@ -6,7 +6,7 @@ El proyecto a desarrollar dentro de este repositorio fue nombrado "Chambitas". E
 Como se mencionó antes, actualmente nos enfrentamos a una situación complicada derivada del confinamiento. Dicha situación implica no solo un desafío para el sector salud, sino también para el sector económico. Muchas personas han perdido sus empleos y por situaciones personales tal vez no pueden salir a ofrecer sus servicios de puerta en puerta. Esto provoca que personas que tal vez estén en busca de esos servicios no lleguen a encontrarlos. Por tal motivo se ha buscado una solución que ponga en contacto a prestadores y prestarios, sin necesidad de poner su salud en riesgo.
 
 # Necesidades identificadas
-## `Prestarios`
+## `Prestario`
 * Poder tener distintas opciones de prestadores de un servicio que sean fáciles de consultar.
 * Contar con la información básica de un posible prestador.
 * Poder consultar la trayectoria del prestador de servicio.
