@@ -10,7 +10,7 @@ Este flujo de trabajo no agrega ningún concepto o comando nuevo más allá de l
 | :-------------|:-----------|:------------|:---------------|
 | `master`      | SI         | N/A         | Lo que está vivo en producción (**estable**). <br/> Se requiere una solicitud de extracción para fusionar el código en `master`. |
 | `develop`     | SI         | `master`    | El último estado de desarrollo (**inestable**). |
-| feature       | NO         | `develop`   | Funciones de vanguardia (**inestable**). Estas ramas se utilizan para cualquier característica de mantenimiento / desarrollo activo.  |
+| `feature`       | NO         | `develop`   | Funciones de vanguardia (**inestable**). Estas ramas se utilizan para cualquier característica de mantenimiento / desarrollo activo.  |
 | `release-vX.Y.Z` | NO      | `develop`    | Una rama de lanzamiento temporal que sigue al control de versiones. <br/> Se requiere una solicitud de extracción para fusionar el código en cualquier rama `release-vX.Y.Z`. |
 | `hotfix-*`    | NO         | `master`    | Estas son correcciones de errores contra la producción. <br/> Esta rama se debe fusionar nuevamente en el desarrollo y cualquier rama de lanzamiento. |
 
