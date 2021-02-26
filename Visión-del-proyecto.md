@@ -23,6 +23,5 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 | **Unidad administrativa solicitante**| **Involucrados en la solicitud** |
 | :-------------|:-----------|
 | Universidad Veracruzana, Facultad Estadística e Informática. | Omar Baltazar Islas: Diseñador de UX/UI, analista y programador.
-Ricardo Ruíz Alarcón: Diseñador de software, analista y programador.
-|
+| |Ricardo Ruíz Alarcón: Diseñador de software, analista y programador.|
 
