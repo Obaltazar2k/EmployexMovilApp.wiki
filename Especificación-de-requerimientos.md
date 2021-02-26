@@ -17,3 +17,24 @@
 | ------------- | ------------- | ------------- | ------------- |
 | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda |
 | Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda |
+
+# Fechas de elaboración y actualizaciones
+| Responsable | Versión | Fecha | Descripción |
+| ------------- | ------------- | ------------- | ------------- |
+| Ricardo Ruíz Alarcón | 1.0 | 19/02/2021 | Primer detalle de especificación de requerimientos. |
+
+# Firmas de Elaboración, Revisión y Autorización
+## Elaboración
+| Nombre | Puesto | Firma |
+| ------------- | ------------- | ------------- |
+| Ricardo Ruíz Alarcón | Integrante del equipo| N/A |
+
+## Revisión
+| Nombre | Puesto | Firma |
+| ------------- | ------------- | ------------- |
+| Omar Baltazar Islas | Integrante del equipo| N/A |
+
+## Elaboración
+| Nombre | Puesto | Firma |
+| ------------- | ------------- | ------------- |
+| Omar Baltazar Islas | Integrante del equipo| N/A |
