@@ -1,4 +1,4 @@
-# Proyecto de DSR-DA (Desarrollo de sistemas en red y desarrollo de aplicaciones)
+# Visión del proyecto
 
 El proyecto a desarrollar dentro de este repositorio fue nombrado "Chambitas". El cual tiene como objetivo ofrecer una alternativa para hacer frente a la situación de pandemia que estamos viviendo. Para esto, la aplicación permitirá que los usuarios se registren para ofrecer sus servicios a la comunidad dentro del esta. De igual forma, permitirá que especifica su servicio, la preparación que tiene y, de ser el caso, podrá agregar su CV (Curriculum Vitae). De igual forma, si algún otro usuario está interesado podrá consultar el perfil de prestador del servicio para posteriormente, si así lo desea, ponerse en contacto con él. Todo lo anterior con el fin de poder darse a conocer sin la necesidad de salir de casa, oreciendo sus habilidades a través de la aplicación en cuestión. 
 
