@@ -40,4 +40,13 @@ Las ramas de mantenimiento o `hotfix` se utilizan para parchear rápidamente las
 
 ![](https://github.com/Obaltazar2k/DSR-DA/blob/main/Images/HotFixBranch.jpg)
 
-Tener una línea de desarrollo dedicada a la corrección de errores permite a nuestro equipo abordar los problemas sin interrumpir el resto del flujo de trabajo o esperar el próximo ciclo de lanzamiento. 
+Tener una línea de desarrollo dedicada a la corrección de errores permite a nuestro equipo abordar los problemas sin interrumpir el resto del flujo de trabajo o esperar el próximo ciclo de lanzamiento.
+
+# Estructura de mensajes de `commit`
+Cuando hacemos una contribución al repositorio del proyecto (commit), se requiere acompañarla de una breve explicación que sirva de guía a rasgos generales de las modificaciones realizadas. Aunque no es estrictamente código, estos mensajes que acompañan a un commit también deberían seguir unas mínimas buenas prácticas.
+
+## Secciones del mensaje
+podemos dividir en 3 secciones un mensaje: asunto, cuerpo y pie, siendo el `asunto` lo más relevante y lo único imprescindible.
+|Asunto|Breve resumen de los cambios realizados.|
+|Cuerpo|Explicación opcional más detallada que aporta contexto e información adicional.|
+|Pie|Datos opcionales como IDs de issue trackers.|    
