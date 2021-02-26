@@ -17,6 +17,8 @@
 | ------------- | ------------- | ------------- | ------------- |
 | Documento de visión | DST-01 | Descripción general de la necesidad y surgimiento del sistema. | N/A |
 | Diagrama conceptual | DST-03 | Diagrama que muestra los componentes de la solución con base en los requerimientos funcionales, incluyendo todas las acciones, secuencias, entradas, salidas, interfaces y asociaciones para la solución tecnológica | N/A |
+| Arquitectura tecnológica | DST-06 | Lista detallada de los requisitos específicos de la solución para ser considerados dentro de la arquitectura, tanto su funcionalidad, hardware y software. | N/A |
+| Documento de diseño | DST-08 | Descripción del diseño funcional, diagrama de clases, diagramas de secuencia, diagramas de estado, diagramas de actividades, diagramas de estructuras de datos y de cualquier artefacto incluido en el diseño del sistema. | N/A |
 
 # Fechas de elaboración y actualizaciones
 | Responsable | Versión | Fecha | Descripción |
