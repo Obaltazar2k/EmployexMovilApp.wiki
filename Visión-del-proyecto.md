@@ -7,17 +7,17 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 
 # Necesidades identificadas
 ## Prestarios
-•Poder tener distintas opciones de prestadores de un servicio que sean fáciles de consultar.
-•Contar con la información básica de un posible prestador.
-•Poder consultar la trayectoria del prestador de servicio.
-•Poder consultar opiniones de personas que hayan contratado a ese usuario.
-•Poder ponerse en contacto con un usuario para una posible contratación.
+* Poder tener distintas opciones de prestadores de un servicio que sean fáciles de consultar.
+* Contar con la información básica de un posible prestador.
+* Poder consultar la trayectoria del prestador de servicio.
+* Poder consultar opiniones de personas que hayan contratado a ese usuario.
+* Poder ponerse en contacto con un usuario para una posible contratación.
 
 ## Prestador
-•Poder registrar su información indicando a que área se enfoca sus servicios.
-•Permitirle distribuir su perfil a clientes potenciales.
-•Permitir al usuario registrar su trayectoria en el servicio que brinda.
-•Contactar con clientes interesados.
+* Poder registrar su información indicando a que área se enfoca sus servicios.
+* Permitirle distribuir su perfil a clientes potenciales.
+* Permitir al usuario registrar su trayectoria en el servicio que brinda.
+* Contactar con clientes interesados.
 
 # Unidad administrativa solicitante e involucrados
 | **Unidad administrativa solicitante**| **Involucrados en la solicitud** |
