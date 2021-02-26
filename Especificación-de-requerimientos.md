@@ -15,8 +15,8 @@
 # Documentación soporte 
 | Documento de soporte | Identificación | Descripción | Ubicación en repositorio |
 | ------------- | ------------- | ------------- | ------------- |
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda |
-| Contenido de la celda | Contenido de la celda | Contenido de la celda | Contenido de la celda |
+| Documento de visión | DST-01 | Descripción general de la necesidad y surgimiento del sistema. | N/A |
+| Diagrama conceptual | DST-03 | Diagrama que muestra los componentes de la solución con base en los requerimientos funcionales, incluyendo todas las acciones, secuencias, entradas, salidas, interfaces y asociaciones para la solución tecnológica | N/A |
 
 # Fechas de elaboración y actualizaciones
 | Responsable | Versión | Fecha | Descripción |
