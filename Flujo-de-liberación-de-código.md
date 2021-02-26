@@ -47,6 +47,6 @@ Cuando hacemos una contribución al repositorio del proyecto (commit), se requie
 
 ## Secciones del mensaje
 podemos dividir en 3 secciones un mensaje: asunto, cuerpo y pie, siendo el `asunto` lo más relevante y lo único imprescindible.
-|Asunto|Breve resumen de los cambios realizados.|
-|Cuerpo|Explicación opcional más detallada que aporta contexto e información adicional.|
-|Pie|Datos opcionales como IDs de issue trackers.|    
+| Asunto | Breve resumen de los cambios realizados. |
+| Cuerpo | Explicación opcional más detallada que aporta contexto e información adicional. |
+| Pie | Datos opcionales como IDs de issue trackers. |    
