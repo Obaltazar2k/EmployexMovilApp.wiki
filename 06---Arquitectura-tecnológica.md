@@ -23,7 +23,18 @@ El proyecto final debe implementar los siguientes arquetipos de aplicación (Mic
 * Deberá incluir un prototipo de baja fidelidad de la interfaz de usuario.
 
 # Arquitecturas de solución viables
-Pendiente
+* Plataformas soportadas. 
+> Es importante en recursos de plataforma, valoramos LINUX como sistema operativo para la base de datos y los servidores de comunicaciones, pero es tentativo debido a la facilidad de Windows.
+* Gestores de bases de datos soportados.
+> Considerando una base de datos relacional, como MySQL o SQL.
+* Posibilidades y rendimiento de las comunicaciones si el sistema tiene extensión geográfica.
+* Facilidades y posibilidades de las herramientas de planificación y desarrollo. 
+> Valoramos aquí la curva de aprendizaje en esas herramientas, utilizando GanttProyect y Microsoft Excel para la planificación y nos encontramos en exploración de las herramientas para desarrollo a parte de Docker y Android Studio.
+* Documentación técnica y de usuario disponible.
+* Gestión de la seguridad.
+* Internacionalización.
+> Al implementarse de forma distribuida consideramos la integración multiidioma para al menos 2 idiomas en el cliente (inglés y español).
+* Seguimiento de los estándares.
 
 # Fechas de elaboración y actualizaciones
 | Responsable | Versión | Fecha | Descripción |
