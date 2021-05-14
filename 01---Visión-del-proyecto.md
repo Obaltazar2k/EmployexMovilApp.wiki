@@ -37,7 +37,7 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 | RESTRIC-4 | Deberá desplegarse utilizando contenedores.
 | RESTRIC-5 | Deberá estar implementado en un lenguaje de programación diferente a la aplicación de cliente rico.
 
-# Requerimientos funcionales
+# `Requerimientos funcionales`
 | **Identificador**| **Descripción** |
 | :-------------|:-----------|
 | RF-1 | El usuario deberá poder registrarse en el sistema y seleccionar entre 2 tipos de usuario (Independiente u Organización).
@@ -55,10 +55,10 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 | RF-13 | El perfil del usuario Independiente deberá mostrar las veces que ha sido de interés para una Oferta de trabajo.
 | RF-14 | El usuario que realice una Oferta de trabajo deberá poder aceptar o no a un aplicante.
 
-# Requerimientos no funcionales
+# `Requerimientos no funcionales`
 | **Identificador**| **Descripción** |
 | :-------------|:-----------|
-| RNF-1 | Seguridad: 1. Habla de ataques al sistema. 2. Hola
-| RNF-2 | La capa de servicios deberá incluir servicios RESTful y RPC.
-| RNF-3 | La capa de datos deberá hacer uso de al menos una base de datos relacional o NoSQL.
-| RNF-4 | Deberá desplegarse utilizando contenedores.
+| RNF-1 | **Seguridad:** 1. Habla de ataques al sistema.
+| RNF-2 | **Desempeño:** Habla de eventos arribando al sistema, cuánta comunicación es necesaria entre componentes, que funcionalidad ha sido asignada a cada componente y como son asignados los recursos compartidos
+| RNF-3 | **Disponibilidad:** Habla de fallas de un sistema
+| RNF-4 | **Usabilidad:** Habla de facilidad de uso del sistema
