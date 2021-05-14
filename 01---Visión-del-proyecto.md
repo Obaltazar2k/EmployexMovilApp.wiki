@@ -58,8 +58,7 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 # Requerimientos no funcionales
 | **Identificador**| **Descripción** |
 | :-------------|:-----------|
-| RNF-1 | Seguridad:
-1. Habla de ataques al sistema.
+| RNF-1 | Seguridad: 1. Habla de ataques al sistema. 2. Hola
 | RNF-2 | La capa de servicios deberá incluir servicios RESTful y RPC.
 | RNF-3 | La capa de datos deberá hacer uso de al menos una base de datos relacional o NoSQL.
 | RNF-4 | Deberá desplegarse utilizando contenedores.
