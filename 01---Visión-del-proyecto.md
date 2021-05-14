@@ -62,3 +62,24 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 | RNF-2 | **Desempeño:** Habla de eventos arribando al sistema, cuánta comunicación es necesaria entre componentes, que funcionalidad ha sido asignada a cada componente y como son asignados los recursos compartidos
 | RNF-3 | **Disponibilidad:** Habla de fallas de un sistema
 | RNF-4 | **Usabilidad:** Habla de facilidad de uso del sistema
+
+# Fechas de elaboración y actualizaciones
+| Responsable | Versión | Fecha | Descripción |
+| ------------- | ------------- | ------------- | ------------- |
+| Omar Baltazar Islas | 2.0 | 13/05/2021 | Segunda versión de visión del proyecto. |
+
+# Firmas de Elaboración, Revisión y Autorización
+## Elaboración
+| Nombre | Puesto | Firma |
+| ------------- | ------------- | ------------- |
+| Omar Baltazar Islas | Integrante del equipo| N/A |
+
+## Revisión
+| Nombre | Puesto | Firma |
+| ------------- | ------------- | ------------- |
+| Ricardo Ruíz Alarcón | Integrante del equipo| N/A |
+
+## Autorización
+| Nombre | Puesto | Firma |
+| ------------- | ------------- | ------------- |
+| Ricardo Ruíz Alarcón | Integrante del equipo| N/A |
