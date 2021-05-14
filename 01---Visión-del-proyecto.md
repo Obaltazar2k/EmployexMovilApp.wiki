@@ -54,3 +54,12 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 | RF-12 | El perfil del usuario Organización debe mostrar las aptitudes más solicitadas en los usuarios contratados.
 | RF-13 | El perfil del usuario Independiente deberá mostrar las veces que ha sido de interés para una Oferta de trabajo.
 | RF-14 | El usuario que realice una Oferta de trabajo deberá poder aceptar o no a un aplicante.
+
+# Requerimientos no funcionales
+| **Identificador**| **Descripción** |
+| :-------------|:-----------|
+| RNF-1 | Seguridad:
+1. Habla de ataques al sistema.
+| RNF-2 | La capa de servicios deberá incluir servicios RESTful y RPC.
+| RNF-3 | La capa de datos deberá hacer uso de al menos una base de datos relacional o NoSQL.
+| RNF-4 | Deberá desplegarse utilizando contenedores.
