@@ -7,7 +7,7 @@
 | **Referencias necesarias** | Las referencias necesarias se encuentran en el apartado de documentación soporte mas adelante así como en la wiki de este repositorio |
 
 # Requerimientos específicos 
-##  `Requerimientos funcionales`
+## `Requerimientos funcionales`
 | **Identificador**| **Descripción** |
 | :-------------|:-----------|
 | RF-1 | El usuario deberá poder registrarse en el sistema y seleccionar entre 2 tipos de usuario (Independiente u Organización).
@@ -24,6 +24,14 @@
 | RF-12 | El perfil del usuario Organización debe mostrar las aptitudes más solicitadas en los usuarios contratados.
 | RF-13 | El perfil del usuario Independiente deberá mostrar las veces que ha sido de interés para una Oferta de trabajo.
 | RF-14 | El usuario que realice una Oferta de trabajo deberá poder aceptar o no a un aplicante.
+
+## `Requerimientos no funcionales`
+| **Identificador**| **Descripción** |
+| :-------------|:-----------|
+| RNF-1 | **Seguridad:** 1. Habla de ataques al sistema.
+| RNF-2 | **Desempeño:** Habla de eventos arribando al sistema, cuánta comunicación es necesaria entre componentes, que funcionalidad ha sido asignada a cada componente y como son asignados los recursos compartidos
+| RNF-3 | **Disponibilidad:** Habla de fallas de un sistema
+| RNF-4 | **Usabilidad:** Habla de facilidad de uso del sistema
 
 # Documentación soporte 
 | Documento de soporte | Identificación | Descripción | Ubicación en repositorio |
