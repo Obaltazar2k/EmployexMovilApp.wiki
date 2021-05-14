@@ -7,14 +7,23 @@
 | **Referencias necesarias** | Las referencias necesarias se encuentran en el apartado de documentación soporte mas adelante así como en la wiki de este repositorio |
 
 # Requerimientos específicos 
-| Identificador | Descripción |
-| ------------- | ------------- |
-| RF1 | El sistema deberá implementar funciones a por lo menos dos clases de usuario |
-| RF2 | El sistema deberá implementar el uso de roles y autorización |
-| RF3 | El sistema deberá registrar usuarios |
-| RF4 | El sistema deberá incluir autenticación |
-| RF5 | El sistema deberá incluir el uso de reportes y gráficas |
-| RF6 | El sistema deberá manejar archivos multimedia |
+##  `Requerimientos funcionales`
+| **Identificador**| **Descripción** |
+| :-------------|:-----------|
+| RF-1 | El usuario deberá poder registrarse en el sistema y seleccionar entre 2 tipos de usuario (Independiente u Organización).
+| RF-2 | El usuario deberá poder verificar su registro por correo electrónico.
+| RF-3 | El usuario podrá modificar los datos de su perfil en todo momento, incluyendo la foto de perfil.
+| RF-4 | El usuario Independiente podrá crear secciones de interés en su perfil a las cuales podrá añadir archivos.
+| RF-5 | Los dos usuarios pueden publicar ofertas de trabajo que incluyan archivos.
+| RF-6 | Solo el usuario Independiente podrá aplicar para Ofertas de trabajo publicadas.
+| RF-7 | Los usuarios podrán consultar los perfiles de otros.
+| RF-8 | El sistema deberá contabilizar y mostrar un reporte de cuántas veces ha sido visitado un perfil de usuario.
+| RF-9 | Si un usuario publica una Oferta de trabajo, el usuario que publicó la oferta podrá consultar la lista de usuarios independientes interesados en aplicar para dicha oferta.
+| RF-10 | El usuario Independiente deberá poder seleccionar aptitudes predeterminadas del sistema en las cuales encaje su perfil.
+| RF-11 | El usuario podrá seleccionar etiquetas de áreas laborales predeterminadas del sistema para incluir en sus Ofertas de trabajo.
+| RF-12 | El perfil del usuario Organización debe mostrar las aptitudes más solicitadas en los usuarios contratados.
+| RF-13 | El perfil del usuario Independiente deberá mostrar las veces que ha sido de interés para una Oferta de trabajo.
+| RF-14 | El usuario que realice una Oferta de trabajo deberá poder aceptar o no a un aplicante.
 
 # Documentación soporte 
 | Documento de soporte | Identificación | Descripción | Ubicación en repositorio |
