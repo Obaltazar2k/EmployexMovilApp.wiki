@@ -49,11 +49,10 @@ Como se mencionó antes, actualmente nos enfrentamos a una situación complicada
 | RF-7 | Los usuarios podrán consultar los perfiles de otros.
 | RF-8 | El sistema deberá contabilizar y mostrar un reporte de cuántas veces ha sido visitado un perfil de usuario.
 | RF-9 | Si un usuario publica una Oferta de trabajo, el usuario que publicó la oferta podrá consultar la lista de usuarios independientes interesados en aplicar para dicha oferta.
-| RF-10 | El usuario Independiente deberá poder seleccionar aptitudes predeterminadas del sistema en las cuales encaje su perfil.
-| RF-11 | El usuario podrá seleccionar etiquetas de áreas laborales predeterminadas del sistema para incluir en sus Ofertas de trabajo.
-| RF-12 | El perfil del usuario Organización debe mostrar las aptitudes más solicitadas en los usuarios contratados.
-| RF-13 | El perfil del usuario Independiente deberá mostrar las veces que ha sido de interés para una Oferta de trabajo.
-| RF-14 | El usuario que realice una Oferta de trabajo deberá poder aceptar o no a un aplicante.
+| RF-10 | El usuario podrá seleccionar etiquetas de áreas laborales predeterminadas del sistema para incluir en sus Ofertas de trabajo.
+| RF-11 | El perfil del usuario Organización debe mostrar las aptitudes más solicitadas en los usuarios contratados.
+| RF-12 | El perfil del usuario Independiente deberá mostrar las veces que ha sido de interés para una Oferta de trabajo.
+| RF-13 | El usuario que realice una Oferta de trabajo deberá poder aceptar o no a un aplicante.
 
 # `Requerimientos no funcionales`
 | **Identificador**| **Descripción** |
