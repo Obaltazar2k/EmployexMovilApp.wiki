@@ -1,14 +1,17 @@
 # `Diagrama de contexto`
 Este diagrama define los límites entre el sistema y su ambiente, mostrando las entidades que interactúan con él. Es una vista de alto nivel del sistema.
+
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/ContextDiagram.png)
 
 ## `Vista de casos de uso`
 ## Diagrama uml de casos de uso - Usuario independiente
 A continuación se muestra el diagrama de casos de uso representado por los requerimientos funcionales previamente listados para el usuario independiente.
+
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/Independiente%20Use%20Cases.png)
 
 ## Diagrama uml de casos de uso - Usuario organización
 A continuación se muestra el diagrama de casos de uso representado por los requerimientos funcionales previamente listados para el usuario organización.
+
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/Organizacion%20Use%20Cases.png)
 
 # `Diagrama uml de clases`
@@ -16,6 +19,7 @@ A continuación se muestra el diagrama de clases que describe la estructura est�
 
 Básicamente muestra la estructura de los usuarios en relación con las ofertas de trabajo.
 Debido a que el usuario independiente es quien puede agregar información sobre sí mismo, es él quien tiene relación con estos objetos.
+
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/ModeloDominio.jpg)
 
 # `Vista física`
@@ -29,4 +33,5 @@ La API será almacenada dentro de un contenedor docker, el cual se encontrará c
 El sistema se despliega a partir de un docker-compose que permite la creación de un contenedor en base a una imagen de MySQL y la creación del otro contenedor en base a un dockerfile ubicado en el directorio local donde se ejecuta ese docker-compose.
 
 Como puede observarse, los clientes (sean de computadora o teléfono inteligente) pueden realizar sus peticiones al API por medio de HTTP.
+
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/DiagramaDespliegue.png)
