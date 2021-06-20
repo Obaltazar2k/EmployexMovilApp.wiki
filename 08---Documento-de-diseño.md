@@ -3,7 +3,7 @@ Este diagrama define los límites entre el sistema y su ambiente, mostrando las 
 
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/ContextDiagram.png)
 
-## `Vista de casos de uso`
+# `Vista de casos de uso`
 ## Diagrama uml de casos de uso - Usuario independiente
 A continuación se muestra el diagrama de casos de uso representado por los requerimientos funcionales previamente listados para el usuario independiente.
 
