@@ -22,9 +22,6 @@ Debido a que el usuario independiente es quien puede agregar información sobre 
 
 ![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/ModeloDominio.jpg)
 
-# `Vista física`
-![](https://github.com/Obaltazar2k/EmployexMovilApp/blob/master/Images/Physical%20View.png)
-
 # `Vista de despliegue`
 A continuación se muestra el diagrama de despliegue utilizado para visualizar los procesadores / nodos / dispositivos de hardware del sistema, la comunicación entre ellos y la ubicación de los archivos de software en ese hardware.
 
